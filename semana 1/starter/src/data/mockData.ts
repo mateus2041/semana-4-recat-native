@@ -1,0 +1,43 @@
+// ============================================================
+// MOCK DATA — src/data/mockData.ts
+// ============================================================
+// Datos de ejemplo para sistema bancario.
+// Incluye cuentas, tarjetas o productos financieros.
+// ============================================================
+
+import { Item } from '../types';
+
+export const MOCK_ITEMS: Item[] = [
+  {
+    id: '1',
+    name: 'Cuenta de Ahorros Premium',
+    subtitle: 'Ahorra con beneficios exclusivos y transferencias gratis',
+    imageUri: 'https://picsum.photos/seed/bank1/300/200',
+    balance: '8,500,000',
+    type: 'Cuenta de Ahorros',
+  },
+  {
+    id: '2',
+    name: 'Cuenta Corriente Empresarial',
+    subtitle: 'Gestión financiera para negocios y empresas',
+    imageUri: 'https://picsum.photos/seed/bank2/300/200',
+    balance: '25,300,000',
+    type: 'Cuenta Corriente',
+  },
+  {
+    id: '3',
+    name: 'Tarjeta de Crédito Gold',
+    subtitle: 'Compras internacionales y beneficios premium',
+    imageUri: 'https://picsum.photos/seed/bank3/300/200',
+    balance: '12,000,000',
+    type: 'Tarjeta de Crédito',
+  },
+  {
+    id: '4',
+    name: 'Crédito Hipotecario Familiar',
+    subtitle: 'Financia tu vivienda con tasas preferenciales',
+    imageUri: 'https://picsum.photos/seed/bank4/300/200',
+    balance: '150,000,000',
+    type: 'Crédito',
+  },
+];
